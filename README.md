@@ -180,9 +180,11 @@ I enjoy creating real-world MERN stack projects and continuously improving my de
 
 ### 🌐 Connect With Me
 
-- GitHub: https://github.com/harshitraj7304
-- LinkedIn: https://linkedin.com/in/your-linkedin
-- Email: [your-email@example.com](mailto:your-email@example.com)
+📧 Email: your- harshitraj7304845705@gmail.com
+
+🔗 LinkedIn: https://linkedin.com/in/harshit-raj-35a657229
+
+🔗 GitHub: https://github.com/harshitraj7304
 
 ---
 
